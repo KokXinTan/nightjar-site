@@ -1,12 +1,12 @@
 ---
-title: Duskjar privacy policy
+title: Nightjar privacy policy
 ---
 
 # Privacy policy
 
 Last updated 9 September 2026.
 
-Duskjar does not collect, transmit or sell any personal data.
+Nightjar does not collect, transmit or sell any personal data.
 
 - Your moods, sentences and photos are stored only on your device, in the app's private container. They are included in your own iPhone backups if you have backups enabled.
 - The app has no accounts, no servers, no analytics and no advertising. It makes no network requests.
