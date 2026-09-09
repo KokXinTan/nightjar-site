@@ -1,0 +1,3 @@
+title: Duskjar
+theme: minima
+exclude: ["*-astra.md", "*-plan.md", "*-notes.md", "*-spec.md", "roadmap.md", "release.md", "store-copy.md", "data-safety.md", "cork-rules.md", "DIRECTION.md", "icon.md"]
