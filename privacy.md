@@ -19,4 +19,4 @@ Nightjar does not collect, transmit or sell any personal data.
 
 If this changes in a future version, this page and the App Store privacy label will be updated first.
 
-Contact: kokxin.tan@gmail.com
+Contact: kokxin38@gmail.com

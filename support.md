@@ -4,7 +4,7 @@ title: Nightjar support
 
 # Support
 
-Nightjar is made by one independent developer. For help, questions or ideas, email **kokxin.tan@gmail.com** with "Nightjar" in the subject.
+Nightjar is made by one independent developer. For help, questions or ideas, email **kokxin38@gmail.com** with "Nightjar" in the subject.
 
 ## Your entries
 
