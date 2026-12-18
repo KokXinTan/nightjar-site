@@ -14,4 +14,4 @@ To keep a copy, open **Settings › Keep a copy**. You can save a backup file th
 
 ## Missed a day?
 
-You can still keep a day later in the same month. The days of a month that ended stay open for the first week of the next month.
+You can still keep a missed day later in the same year, back to the month of your first day. The days of a year that ended stay open for the first week of January.
